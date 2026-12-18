@@ -24,8 +24,8 @@ API Gateway self-hosted berbasis Node.js untuk otomatisasi cek transaksi dan cet
 
 > [!NOTE]
 > 💬 **HUBUNGI OWNER & BERGABUNG CHANNEL:**
-> - 👤 **Developer / Owner:** [@ahmadzakiyo](https://t.me/zyvorproject)
-> - 📢 **Channel Update & Project:** [@nuxysproject](https://t.me/zyvorproject)
+> - 👤 **Developer / Owner:** [@ZyyvorAPI](https://t.me/ZyyvorAPI)
+> - 📢 **Channel Update & Project:** [@ZyyvorAPI](https://whatsapp.com/channel/0029Vb8vO7o2f3EEsjefzm0w)
 
 > [!TIP]
 > 📣 **PENGUMUMAN & UPDATE TERBARU: Sistem Login OTP Terminal & Auto-Refresh Token**
@@ -449,8 +449,8 @@ Ada pertanyaan, error, atau mau diskusi? Hubungi langsung:
   </a>
 </p>
 
-- 👤 **Owner / Developer:** [@ahmadzakiyo](https://t.me/zyvorproject)
-- 📢 **Channel (Update & Project):** [@nuxysproject](https://t.me/zyvorproject)
+- 👤 **Owner / Developer:** [@ZyyvorAPI](https://t.me/ZyyvorAPI)
+- 📢 **Channel (Update & Project):** [@ZyyvorAPI](https://whatsapp.com/channel/0029Vb8vO7o2f3EEsjefzm0w)
 
 ---
 

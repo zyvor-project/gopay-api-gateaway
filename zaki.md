@@ -21,10 +21,10 @@
   <a href="https://instagram.com/ahmadzakiyox" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
-  <a href="https://t.me/ahmadzakiyo" target="_blank">
+  <a href="https://t.me/ZyyvorAPI" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
-  <a href="https://t.me/nuxysproject" target="_blank">
+  <a href="https://whatsapp.com/channel/0029Vb8vO7o2f3EEsjefzm0w" target="_blank">
     <img src="https://img.shields.io/badge/Channel-Updates-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Channel"/>
   </a>
 </p>
