@@ -9,12 +9,12 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/zyvorproject">
+  <a href="https://t.me/ZyyvorAPI">
     <img src="https://img.shields.io/badge/Telegram-Chat%20Owner-2CA5E0?logo=telegram&logoColor=white&style=for-the-badge" alt="Chat Owner" />
   </a>
   &nbsp;
-  <a href="https://t.me/zyvorproject">
-    <img src="https://img.shields.io/badge/Telegram-Channel%20Updates-2CA5E0?logo=telegram&logoColor=white&style=for-the-badge" alt="Channel" />
+  <a href="https://whatsapp.com/channel/0029Vb8vO7o2f3EEsjefzm0w">
+    <img src="https://img.shields.io/badge/WhatsApp-Channel%20Updates-25D366?logo=whatsapp&logoColor=white&style=for-the-badge" alt="Channel" />
   </a>
 </p>
 
@@ -440,12 +440,12 @@ gopay-gateway/
 Ada pertanyaan, error, atau mau diskusi? Hubungi langsung:
 
 <p align="center">
-  <a href="https://t.me/zyvorproject">
+  <a href="https://t.me/ZyyvorAPI">
     <img src="https://img.shields.io/badge/Telegram-Chat%20Owner-2CA5E0?logo=telegram&logoColor=white&style=for-the-badge" alt="Chat Owner" />
   </a>
   &nbsp;
-  <a href="https://t.me/zyvorproject">
-    <img src="https://img.shields.io/badge/Telegram-Channel%20Updates-2CA5E0?logo=telegram&logoColor=white&style=for-the-badge" alt="Channel" />
+  <a href="https://whatsapp.com/channel/0029Vb8vO7o2f3EEsjefzm0w">
+    <img src="https://img.shields.io/badge/WhatsApp-Channel%20Updates-25D366?logo=whatsapp&logoColor=white&style=for-the-badge" alt="Channel" />
   </a>
 </p>
 
