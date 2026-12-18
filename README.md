@@ -451,15 +451,3 @@ Ada pertanyaan, error, atau mau diskusi? Hubungi langsung:
 
 - 👤 **Owner / Developer:** [@ZyyvorAPI](https://t.me/ZyyvorAPI)
 - 📢 **Channel (Update & Project):** [@ZyyvorAPI](https://whatsapp.com/channel/0029Vb8vO7o2f3EEsjefzm0w)
-
----
-
-## ☕ Dukung Project Ini
-
-Kalau project ini bermanfaat buat kamu, traktir saya kopi ya! ☕
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ahmadzakiyox/DB/main/6269360055874426106_121.jpg" alt="QRIS Donasi ahmadzakiyo" width="250" />
-  <br/>
-  <sub>Nominal bebas — terima kasih banyak! 🙏</sub>
-</p>
