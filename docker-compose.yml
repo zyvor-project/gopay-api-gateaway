@@ -1,9 +1,9 @@
 version: '3.8'
 
 services:
-  gopay-gateway:
+  zyvor-gateway:
     build: .
-    container_name: gopay-gateway
+    container_name: zyvor-gateway
     restart: always
     ports:
       - "3000:3000"

@@ -1,4 +1,4 @@
-# GoPay Merchant Gateway
+# Zyvor Project Gateway
 
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-18.x-339933?logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -9,23 +9,23 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/ahmadzakiyo">
+  <a href="https://t.me/zyvorproject">
     <img src="https://img.shields.io/badge/Telegram-Chat%20Owner-2CA5E0?logo=telegram&logoColor=white&style=for-the-badge" alt="Chat Owner" />
   </a>
   &nbsp;
-  <a href="https://t.me/nuxysproject">
+  <a href="https://t.me/zyvorproject">
     <img src="https://img.shields.io/badge/Telegram-Channel%20Updates-2CA5E0?logo=telegram&logoColor=white&style=for-the-badge" alt="Channel" />
   </a>
 </p>
 
-API Gateway self-hosted berbasis Node.js untuk otomatisasi cek transaksi dan cetak QRIS dinamis dari akun **GoPay / GoFood Merchant** kamu.
+API Gateway self-hosted berbasis Node.js untuk otomatisasi cek transaksi dan cetak QRIS dinamis dari akun **Zyvor / GoFood Merchant** kamu.
 
 ---
 
 > [!NOTE]
 > 💬 **HUBUNGI OWNER & BERGABUNG CHANNEL:**
-> - 👤 **Developer / Owner:** [@ahmadzakiyo](https://t.me/ahmadzakiyo)
-> - 📢 **Channel Update & Project:** [@nuxysproject](https://t.me/nuxysproject)
+> - 👤 **Developer / Owner:** [@ahmadzakiyo](https://t.me/zyvorproject)
+> - 📢 **Channel Update & Project:** [@nuxysproject](https://t.me/zyvorproject)
 
 > [!TIP]
 > 📣 **PENGUMUMAN & UPDATE TERBARU: Sistem Login OTP Terminal & Auto-Refresh Token**
@@ -38,7 +38,7 @@ API Gateway self-hosted berbasis Node.js untuk otomatisasi cek transaksi dan cet
 
 > [!WARNING]
 > ⚠️ **DISCLAIMER PROYEK TIDAK RESMI:**
-> Project ini **tidak berafiliasi** dengan PT GoTo Gojek Tokopedia Tbk / GoPay. Gunakan dengan bijak. Polling yang terlalu agresif bisa memicu pembatasan akun. Risiko ditanggung pengguna sepenuhnya. Seluruh data berjalan 100% aman di server Anda sendiri tanpa dikirim ke pihak ketiga.
+> Project ini **tidak berafiliasi** dengan PT GoTo Gojek Tokopedia Tbk / Zyvor. Gunakan dengan bijak. Polling yang terlalu agresif bisa memicu pembatasan akun. Risiko ditanggung pengguna sepenuhnya. Seluruh data berjalan 100% aman di server Anda sendiri tanpa dikirim ke pihak ketiga.
 
 ---
 
@@ -49,7 +49,7 @@ API Gateway self-hosted berbasis Node.js untuk otomatisasi cek transaksi dan cet
 - 🧾 **QRIS Dinamis (EMVCo)** — Generate QRIS nominal custom dari QRIS statis merchant secara lokal dengan parser EMVCo presisi tinggi (CRC16).
 - 📱 **Halaman Checkout QRIS Interaktif** — UI web modern siap pakai dengan timer hitung mundur 5 menit, tombol cek manual anti-banned, & auto-polling opsional (8s).
 - ✅ **Cek Pembayaran Real-Time** — Cocokkan nominal + waktu transaksi secara otomatis. Setiap payment memiliki `trx_id` unik sehingga **dua payment nominal sama tidak akan saling klaim** (anti duplikat klaim per TRX-ID).
-- 📋 **Riwayat Mutasi Transaksi** — Ambil daftar mutasi QRIS/GoPay/Kartu dalam rentang waktu tertentu.
+- 📋 **Riwayat Mutasi Transaksi** — Ambil daftar mutasi QRIS/Zyvor/Kartu dalam rentang waktu tertentu.
 - 🌐 **Dua Cara Request (GET & POST)** — Bisa dipanggil via URL query di browser atau JSON body dari backend web store.
 - 🔒 **Proteksi API Key & Public QR API** — Endpoint backend dilindungi `API_KEY` rahasia, serta mendukung endpoint check status public aman untuk frontend UI.
 - 🐳 **Docker, PM2 & Pterodactyl Ready** — Siap di-deploy ke VPS Linux, cPanel, atau Pterodactyl Panel dalam hitungan menit.
@@ -68,7 +68,7 @@ API Gateway self-hosted berbasis Node.js untuk otomatisasi cek transaksi dan cet
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone https://github.com/ahmadzakiyox/gopay-api-gateaway.git
+git clone https://github.com/zyvor-project/gopay-api-gateaway.git
 cd gopay-api-gateaway
 npm install
 ```
@@ -114,7 +114,7 @@ sudo apt install -y nodejs
 ### 📍 Langkah 2: Setup Project & Login OTP Pertama Kali
 ```bash
 # Clone repository
-git clone https://github.com/ahmadzakiyox/gopay-api-gateaway.git
+git clone https://github.com/zyvor-project/gopay-api-gateaway.git
 cd gopay-api-gateaway
 
 # Install dependencies
@@ -144,7 +144,7 @@ PM2 adalah Process Manager untuk Node.js agar server otomatis hidup kembali jika
 
 2. **Jalankan gateway dengan PM2:**
    ```bash
-   pm2 start server.js --name "gopay-gateway"
+   pm2 start server.js --name "zyvor-gateway"
    ```
 
 3. **Simpan agar otomatis jalan saat VPS di-reboot:**
@@ -156,8 +156,8 @@ PM2 adalah Process Manager untuk Node.js agar server otomatis hidup kembali jika
 
 4. **Perintah Berguna PM2:**
    - Cek status server: `pm2 status`
-   - Cek log real-time: `pm2 logs gopay-gateway`
-   - Restart server: `pm2 restart gopay-gateway`
+   - Cek log real-time: `pm2 logs zyvor-gateway`
+   - Restart server: `pm2 restart zyvor-gateway`
 
 ---
 
@@ -209,7 +209,7 @@ Bagi kamu yang menggunakan **cPanel Shared Hosting / Web Hosting** (seperti Niag
 
 ### 📍 Langkah 1: Upload File ke cPanel
 1. Masuk ke **cPanel** -> **File Manager**.
-2. Buat folder baru (misal `gopay-gateway`) atau upload seluruh source code ke folder yang diinginkan.
+2. Buat folder baru (misal `zyvor-gateway`) atau upload seluruh source code ke folder yang diinginkan.
 3. Pastikan file `.env` sudah ada dan diisi (salin dari `.env.example`).
    - ⚠️ **Perhatian Port:** Jangan menyetel `PORT=443` atau `PORT=80` di `.env`. Biarkan `PORT=3000` atau hapus baris `PORT`. cPanel akan secara otomatis menangani SSL HTTPS domain kamu.
 
@@ -219,7 +219,7 @@ Bagi kamu yang menggunakan **cPanel Shared Hosting / Web Hosting** (seperti Niag
 3. Isi konfigurasi sebagai berikut:
    - **Node.js version:** Pilih **`18.x`** *(Wajib 18.x)*
    - **Application mode:** `Production`
-   - **Application root:** Nama folder tempat upload (contoh: `gopay-gateway`)
+   - **Application root:** Nama folder tempat upload (contoh: `zyvor-gateway`)
    - **Application URL:** Domain/subdomain kamu (contoh: `gopay.domainkamu.com`)
    - **Application startup file:** **`server.js`** *(Wajib diubah dari default app.js)*
 4. Klik **Create** di pojok kanan atas.
@@ -231,7 +231,7 @@ Bagi kamu yang menggunakan **cPanel Shared Hosting / Web Hosting** (seperti Niag
    ```bash
    bash setup.sh
    ```
-   *Script ini akan otomatis meng-install dependencies dan memandu login OTP GoPay (`node login.js`).*
+   *Script ini akan otomatis meng-install dependencies dan memandu login OTP Zyvor (`node login.js`).*
 
 4. Kembali ke menu **Setup Node.js App** di cPanel, lalu klik tombol **Restart**.
 5. Cek aplikasi di browser: `https://gopay.domainkamu.com/health`.
@@ -294,7 +294,7 @@ Query    : ?api_key=<API_KEY>
 ---
 
 ### `GET /token-status` — Cek Status Sesi Token
-Memverifikasi apakah token GoPay Merchant masih aktif dan valid.
+Memverifikasi apakah token Zyvor Merchant masih aktif dan valid.
 ```http
 GET http://vps-ip:3000/token-status?api_key=RAHASIA
 ```
@@ -304,7 +304,7 @@ GET http://vps-ip:3000/token-status?api_key=RAHASIA
   "success": true,
   "data": {
     "token_status": "valid",
-    "message": "Token dan Sesi GoPay Merchant Aktif"
+    "message": "Token dan Sesi Zyvor Merchant Aktif"
   }
 }
 ```
@@ -379,7 +379,7 @@ GET http://vps-ip:3000/check-payment?amount=25000&trx_id=TRX-A3F8K2M9&api_key=RA
     "transaction_id": "gopay-internal-tx-id",
     "order_id": "GOPAY-1234567890",
     "amount": 25000,
-    "payer_issuer": "GoPay / BCA",
+    "payer_issuer": "Zyvor / BCA",
     "payment_type": "QRIS",
     "transaction_time": "2026-07-24T00:15:12.000Z"
   }
@@ -440,17 +440,17 @@ gopay-gateway/
 Ada pertanyaan, error, atau mau diskusi? Hubungi langsung:
 
 <p align="center">
-  <a href="https://t.me/ahmadzakiyo">
+  <a href="https://t.me/zyvorproject">
     <img src="https://img.shields.io/badge/Telegram-Chat%20Owner-2CA5E0?logo=telegram&logoColor=white&style=for-the-badge" alt="Chat Owner" />
   </a>
   &nbsp;
-  <a href="https://t.me/nuxysproject">
+  <a href="https://t.me/zyvorproject">
     <img src="https://img.shields.io/badge/Telegram-Channel%20Updates-2CA5E0?logo=telegram&logoColor=white&style=for-the-badge" alt="Channel" />
   </a>
 </p>
 
-- 👤 **Owner / Developer:** [@ahmadzakiyo](https://t.me/ahmadzakiyo)
-- 📢 **Channel (Update & Project):** [@nuxysproject](https://t.me/nuxysproject)
+- 👤 **Owner / Developer:** [@ahmadzakiyo](https://t.me/zyvorproject)
+- 📢 **Channel (Update & Project):** [@nuxysproject](https://t.me/zyvorproject)
 
 ---
 

@@ -35,7 +35,7 @@
 
 # 💫 About Me
 
-- 🔭 **I’m currently working on**: High-Performance Payment Gateways ([GoPay Gateway](https://github.com/ahmadzakiyox/gopay-api-gateaway), [ShopeePay Gateway](https://github.com/ahmadzakiyox/shoppepay-api-gateway))
+- 🔭 **I’m currently working on**: High-Performance Payment Gateways ([GoPay Gateway](https://github.com/zyvor-project/gopay-api-gateaway), [ShopeePay Gateway](https://github.com/ahmadzakiyox/shoppepay-api-gateway))
 - 👯 **I’m looking to collaborate on**: Open-source Fintech Tools, Automated Banking & E-Wallet Gateways
 - 🤝 **I’m looking for help with**: Distributed Systems, High-Concurrency Node.js/Go & K8s Orchestration
 - 🌱 **I’m currently learning**: Rust, Advanced Microservice Patterns & ISO 20022 / EMVCo Standards
@@ -128,7 +128,7 @@
 # 🚀 Featured Repositories
 
 <p align="center">
-  <a href="https://github.com/ahmadzakiyox/gopay-api-gateaway">
+  <a href="https://github.com/zyvor-project/gopay-api-gateaway">
     <img src="https://github-readme-stats.shion.dev/api/pin/?username=ahmadzakiyox&repo=gopay-api-gateaway&theme=tokyonight&hide_border=false" alt="GoPay API Gateway" />
   </a>
   &nbsp;&nbsp;

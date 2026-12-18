@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =================================================================
-# GoPay Merchant Gateway - Automated Setup Script (VPS & cPanel)
+# Zyvor Project Gateway - Automated Setup Script (VPS & cPanel)
 # =================================================================
 
 set -e
@@ -12,7 +12,7 @@ NC='\033[0m' # No Color
 
 echo -e "${GREEN}"
 echo "=========================================================="
-echo "        GoPay Merchant Gateway - Setup Helper             "
+echo "        Zyvor Project Gateway - Setup Helper             "
 echo "=========================================================="
 echo -e "${NC}"
 
@@ -60,7 +60,7 @@ echo -e "${GREEN}[OK] Dependencies berhasil diinstall.${NC}\n"
 
 # 4. Opsi Jalankan Login OTP
 echo -e "=========================================================="
-read -p "Apakah Anda ingin menjalankan login OTP GoPay sekarang? (y/n): " RUN_LOGIN
+read -p "Apakah Anda ingin menjalankan login OTP Zyvor sekarang? (y/n): " RUN_LOGIN
 
 if [[ "$RUN_LOGIN" =~ ^[Yy]$ ]]; then
     echo -e "\n[INFO] Menjalankan login.js..."

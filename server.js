@@ -160,15 +160,15 @@ app.use(cors());
 app.use(express.json());
 
 app.get('/', (req, res) => {
-    res.send('GoPay Partner API Gateway Berjalan');
+    res.send('Zyvor Project API Gateway Berjalan');
 });
 
 app.get('/health', (req, res) => {
-    res.json({ status: 'OK', service: 'GoPay Partner API Gateway', timestamp: new Date() });
+    res.json({ status: 'OK', service: 'Zyvor Project API Gateway', timestamp: new Date() });
 });
 
 app.get('/api/health', (req, res) => {
-    res.json({ success: true, message: 'Layanan API GoPay Berfungsi Normal', timestamp: new Date() });
+    res.json({ success: true, message: 'Layanan API Zyvor Berfungsi Normal', timestamp: new Date() });
 });
 
 
@@ -197,7 +197,7 @@ app.get('/token-status', apiKeyAuth, async (req, res) => {
             timeout: 5000
         });
 
-        res.json({ success: true, data: { token_status: 'valid', message: 'Token dan Sesi GoPay Merchant Aktif' } });
+        res.json({ success: true, data: { token_status: 'valid', message: 'Token dan Sesi Zyvor Merchant Aktif' } });
     } catch (err) {
         res.json({ success: false, data: { token_status: 'invalid', message: err.message } });
     }
@@ -309,7 +309,7 @@ app.get('/qr/:id', (req, res) => {
     <div class="card">
         <div class="badge-qris">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-            GoPay / QRIS Dinamis
+            Zyvor / QRIS Dinamis
         </div>
 
         <div class="amount-title">Total Pembayaran</div>
@@ -438,7 +438,7 @@ app.get('/qr/:id', (req, res) => {
 
             if (tx) {
                 document.getElementById('tx-order').innerText = tx.order_id || tx.transaction_id || '-';
-                document.getElementById('tx-issuer').innerText = tx.payer_issuer || 'GoPay / Bank';
+                document.getElementById('tx-issuer').innerText = tx.payer_issuer || 'Zyvor / Bank';
                 document.getElementById('tx-time').innerText = tx.transaction_time ? new Date(tx.transaction_time).toLocaleString('id-ID') : '-';
                 document.getElementById('success-details').style.display = 'block';
             }
@@ -490,7 +490,7 @@ app.get('/transactions', apiKeyAuth, async (req, res) => {
         headers = await sessionManager.getValidHeaders(req.headers['user-agent']);
     }
 
-    if (!headers) return res.status(400).json({ success: false, error: 'Sesi GoPay belum ada. Jalankan `node login.js` di terminal.' });
+    if (!headers) return res.status(400).json({ success: false, error: 'Sesi Zyvor belum ada. Jalankan `node login.js` di terminal.' });
 
     try {
         const fetchTransactions = async (activeHeaders) => {
@@ -537,7 +537,7 @@ app.get('/transactions', apiKeyAuth, async (req, res) => {
             amount: parseInt(tx.gross_amount || tx.real_gross_amount || 0, 10),
             status: tx.transaction_status ? tx.transaction_status.toLowerCase() : 'success',
             time: tx.transaction_time || tx.settlement_time,
-            issuer: tx.qris_provider_aspi_issuer || 'GoPay / Bank',
+            issuer: tx.qris_provider_aspi_issuer || 'Zyvor / Bank',
             order_id: tx.order_id,
             transaction_id: tx.id
         }));
@@ -561,12 +561,12 @@ app.get('/transactions/all', apiKeyAuth, async (req, res) => {
     return app._router.handle({ ...req, url: '/transactions', method: 'GET' }, res);
 });
 
-// Core Helper: Verifikasi Pembayaran dari GoPay API
+// Core Helper: Verifikasi Pembayaran dari Zyvor API
 // qrisId: scope klaim — satu txId hanya bisa diklaim oleh satu qrisId
 async function verifyPayment(amount, startTime, merchantIdOverride = null, userAgent = null, qrisId = null) {
     let headers = await sessionManager.getValidHeaders(userAgent);
     if (!headers) {
-        throw new Error('Sesi GoPay belum ada. Jalankan `node login.js` di terminal.');
+        throw new Error('Sesi Zyvor belum ada. Jalankan `node login.js` di terminal.');
     }
 
     const fetchCheckPayment = async (activeHeaders) => {
@@ -628,7 +628,7 @@ async function verifyPayment(amount, startTime, merchantIdOverride = null, userA
                     transaction_id: txId,
                     order_id: tx.order_id,
                     amount: txAmount,
-                    payer_issuer: tx.qris_provider_aspi_issuer || 'GoPay / Bank',
+                    payer_issuer: tx.qris_provider_aspi_issuer || 'Zyvor / Bank',
                     payment_type: tx.payment_type || tx.transaction_source || 'GOPAY_INSTORE',
                     transaction_time: tx.transaction_time || tx.settlement_time
                 };
@@ -638,7 +638,7 @@ async function verifyPayment(amount, startTime, merchantIdOverride = null, userA
                     transaction_id: txId,
                     order_id: tx.order_id,
                     amount: txAmount,
-                    payer_issuer: tx.qris_provider_aspi_issuer || 'GoPay / Bank',
+                    payer_issuer: tx.qris_provider_aspi_issuer || 'Zyvor / Bank',
                     payment_type: tx.payment_type || tx.transaction_source || 'GOPAY_INSTORE',
                     transaction_time: tx.transaction_time || tx.settlement_time
                 };
@@ -720,7 +720,7 @@ app.all('/check-payment', apiKeyAuth, async (req, res) => {
         logActivity('ERROR', `Gagal periksa pembayaran: ${errorDetail}`);
         return res.status(500).json({
             success: false,
-            message: 'Gagal mengambil data transaksi dari API GoPay',
+            message: 'Gagal mengambil data transaksi dari API Zyvor',
             error: errorDetail
         });
     }
@@ -732,5 +732,5 @@ app.get('/api/logs', apiKeyAuth, (req, res) => {
 });
 
 app.listen(PORT, () => {
-    logActivity('SYSTEM', `GoPay Partner Gateway berjalan pada port ${PORT}`);
+    logActivity('SYSTEM', `Zyvor Project Gateway berjalan pada port ${PORT}`);
 });

@@ -1,7 +1,7 @@
 {
-  "name": "gopay-merchant-gateway",
+  "name": "zyvor-project-gateway",
   "version": "1.0.0",
-  "description": "GoPay Merchant Payment Gateway & QRIS Verification API (Stateless)",
+  "description": "Zyvor Project Payment Gateway & QRIS Verification API (Stateless)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
